@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: config-Server
+
+server:
+  port: 8071
+
+cloud:
+    config:
+        server:
+            native:
+                search-locations: classpath:/config
